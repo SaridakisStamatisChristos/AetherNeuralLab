@@ -1,0 +1,62 @@
+{
+  "status": "PASS_LOCAL_CPU_REPRODUCIBILITY",
+  "scope": "A1–A4 historical evidence audit; not external generalization or production qualification",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5"
+  },
+  "archives": {
+    "nn_lab.zip": "2fdb8b61939466fa7e503e3a23d0b5adb34d77b5aac5bcc80f16b11235d6b031",
+    "AetherNeuralLab_A2.zip": "3aa67478165ae6e8947b0baf2eec3386242a30bf66a421392943662f05d76fed",
+    "AetherNeuralLab_A3.zip": "3c11ca60b4701b5484aee5a7e5b9ae1431d668ad843ab584bf3c435197d460eb",
+    "AetherNeuralLab_A4.zip": "5ea4cee91bc2516016d98e76bd8b4be67cd566bf1cf89f2c27b301d09b9ef14e"
+  },
+  "checks": {
+    "A1": {
+      "neural_replays": 1,
+      "correct": 349,
+      "confusion_matrix_match": true
+    },
+    "A2": {
+      "neural_replays": 15,
+      "classical_refits": 15
+    },
+    "A3": {
+      "neural_replays": 24,
+      "winner": "wide"
+    },
+    "A4": {
+      "neural_replays": 18,
+      "classical_refits": 9,
+      "corruption_hashes_match": 5,
+      "nested_subsets": 9
+    },
+    "fresh_A1": {
+      "correct": 349,
+      "best_epoch": 49,
+      "max_history_delta": 1.1920928955078125e-7,
+      "identical_confusion_matrix": true
+    }
+  },
+  "source_git_blobs": {
+    "experiments/A1_digits_mlp/train.py": "73ecbbb4b1e23c45745b5b9d2603b3c3073dd87e",
+    "experiments/A2_baselines/run.py": "cf30bf8723a47826c3ff4a77735abfa0c996de1a",
+    "experiments/A3_ablations/run.py": "af6d1ad4edc4cdb011681ce137273556feab8682",
+    "experiments/A4_robustness/run.py": "e29d404b9a5ef68bde003116c2e842c91c46ac69"
+  },
+  "source_tree": "aaadc00de176c228d7a6699c15954dbe721938e2",
+  "cumulative_archive": {
+    "filename": "AetherNeuralLab_Campaign_A.zip",
+    "sha256": "c5e3ebd5fd02e6e8fa46e14750400987159d5b2a2ebc5ff406f40d5255f6adb7",
+    "github_hosted": false
+  },
+  "limitations": [
+    "Same dataset reused across campaigns; no external generalization.",
+    "Replayed checkpoints, not full retraining except A1.",
+    "Overlapping test sets and shared images prevent treating runs as independent population replicates.",
+    "Data budgets change update counts.",
+    "No GPU, Windows, CI or memory profiling qualification."
+  ]
+}
