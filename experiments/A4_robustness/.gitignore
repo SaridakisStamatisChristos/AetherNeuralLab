@@ -1,0 +1,5 @@
+*.pt
+results.json
+partial.json
+run.log
+__pycache__/
