@@ -1,0 +1,202 @@
+{
+  "seed": 42,
+  "train": 1149,
+  "validation": 288,
+  "test": 360,
+  "parameters": 17226,
+  "best_epoch": 49,
+  "val_accuracy": 0.9756944179534912,
+  "test_accuracy": 0.9694444537162781,
+  "test_loss": 0.09335093200206757,
+  "correct": 349,
+  "confusion_matrix": [
+    [
+      34,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      36,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36
+    ]
+  ],
+  "errors": [
+    {
+      "index": 1256,
+      "actual": 1,
+      "predicted": 8
+    },
+    {
+      "index": 492,
+      "actual": 6,
+      "predicted": 8
+    },
+    {
+      "index": 1553,
+      "actual": 8,
+      "predicted": 1
+    },
+    {
+      "index": 363,
+      "actual": 1,
+      "predicted": 8
+    },
+    {
+      "index": 639,
+      "actual": 8,
+      "predicted": 1
+    },
+    {
+      "index": 129,
+      "actual": 8,
+      "predicted": 1
+    },
+    {
+      "index": 1573,
+      "actual": 0,
+      "predicted": 4
+    },
+    {
+      "index": 489,
+      "actual": 3,
+      "predicted": 5
+    },
+    {
+      "index": 1264,
+      "actual": 1,
+      "predicted": 8
+    },
+    {
+      "index": 1790,
+      "actual": 8,
+      "predicted": 1
+    },
+    {
+      "index": 1078,
+      "actual": 0,
+      "predicted": 2
+    }
+  ],
+  "torch_version": "2.10.0+cpu",
+  "cuda_available": false,
+  "checkpoint_reload_verification": {
+    "correct": 349,
+    "total": 360,
+    "torch": "2.10.0+cpu",
+    "scikit_learn": "1.8.0",
+    "numpy": "2.3.5"
+  },
+  "archive_sha256": "2fdb8b61939466fa7e503e3a23d0b5adb34d77b5aac5bcc80f16b11235d6b031",
+  "note": "Summary transcribed from original archive; full training history and weights remain in original ZIP."
+}

@@ -1,13 +1,29 @@
 # AetherNeuralLab
 
-A CPU-first computational research laboratory for neural networks, trained from scratch with reproducible experiments and explicit evaluation controls.
+A reproducible, CPU-first computational research laboratory for neural networks trained from scratch. Separate from Project NEURA's emergent communication research.
 
-## Experiment A1 — foundational MLP
+## A1 — foundational MLP
 
-Scikit-learn handwritten digits, 64 → 128 → 64 → 10, ReLU, Adam, seed 42. Historical run: 349/360 correct (96.94%), 17,226 parameters, 50 epochs, best validation-loss checkpoint at epoch 49. Original archive SHA-256: `2fdb8b61939466fa7e503e3a23d0b5adb34d77b5aac5bcc80f16b11235d6b031`. The original binary archive is not yet hosted here.
+| Metric | Historical result |
+|---|---:|
+| Test accuracy | 96.94% |
+| Correct | 349/360 |
+| Parameters | 17,226 |
+| Epochs | 50 |
+| Selected epoch | 49 |
 
-## Principles
+Original checkpoint independently reloaded and evaluated: 349/360 correct. Single split, single seed; not a generalization or novelty claim.
 
-Actual training; held-out evaluation; CPU-first; optional GPU; record negative results; preserve provenance; do not claim novelty or general intelligence without evidence.
+## Reproduce
 
-See `docs/ROADMAP.md` for the planned research programme when available.
+Python 3.11 or compatible. Install CPU PyTorch from its CPU wheel index, then the pinned dependencies.
+
+```sh
+python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python experiments/A1_digits_mlp/train.py
+```
+
+Training generates local weights.pt and results.json; do not overwrite historical evidence. See [A1 historical summary](experiments/A1_digits_mlp/historical_summary.json), [archive provenance](docs/ARCHIVE.md), and [research roadmap](docs/ROADMAP.md). No binary archive is hosted yet.
+
+Actual training, held-out evaluation, optional GPU, negative results, reproducible evidence, and no unsupported novelty claims.

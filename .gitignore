@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.pyc
+experiments/A1_digits_mlp/weights.pt
+experiments/A1_digits_mlp/results.json
