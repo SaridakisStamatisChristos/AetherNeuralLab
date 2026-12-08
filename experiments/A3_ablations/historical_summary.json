@@ -1,0 +1,128 @@
+{
+  "protocol": "Fixed 60/20/20 stratified partition; three initialization/batch seeds per configuration; 40 epochs; test evaluated only for selected config and reference. Dataset reused from A1/A2; no external independent confirmation.",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "threads": 1,
+    "device": "CPU"
+  },
+  "split": {
+    "train": {
+      "count": 1077,
+      "sha256": "74836b6ba8c2982be639fd9b7632f96f8db26a4e74af8bc6deb09547eb56c0d0"
+    },
+    "validation": {
+      "count": 360,
+      "sha256": "cd4bebe21f86eaba46d90d9fbc77d26316806fbdb63877148f2d870619a45248"
+    },
+    "test": {
+      "count": 360,
+      "sha256": "30e30be5486482c609c7cd45395c06759a00fda86d24a101629d8d67b7b8e46b"
+    }
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "selection": {
+    "winner": "wide",
+    "criterion": "minimum mean validation cross entropy",
+    "summary": {
+      "reference": {
+        "mean_val_loss": 0.10663607219854991,
+        "mean_val_accuracy": 0.9685185185185184,
+        "params": 17226,
+        "mean_seconds": 0.6535756149999088
+      },
+      "narrow": {
+        "mean_val_loss": 0.21928165356318155,
+        "mean_val_accuracy": 0.9333333333333332,
+        "params": 2778,
+        "mean_seconds": 0.5605347623333424
+      },
+      "wide": {
+        "mean_val_loss": 0.09495712320009868,
+        "mean_val_accuracy": 0.9722222222222222,
+        "params": 50826,
+        "mean_seconds": 0.8978234676665883
+      },
+      "gelu": {
+        "mean_val_loss": 0.10972826927900314,
+        "mean_val_accuracy": 0.9666666666666667,
+        "params": 17226,
+        "mean_seconds": 0.7665955683333626
+      },
+      "dropout": {
+        "mean_val_loss": 0.10195643703142802,
+        "mean_val_accuracy": 0.9685185185185184,
+        "params": 17226,
+        "mean_seconds": 0.9240889990000293
+      },
+      "adamw": {
+        "mean_val_loss": 0.10690252234538396,
+        "mean_val_accuracy": 0.9685185185185184,
+        "params": 17226,
+        "mean_seconds": 0.6571465563333732
+      },
+      "sgd": {
+        "mean_val_loss": 0.10862463712692261,
+        "mean_val_accuracy": 0.974074074074074,
+        "params": 17226,
+        "mean_seconds": 0.4587828546666515
+      },
+      "fast_adam": {
+        "mean_val_loss": 0.10972982148329417,
+        "mean_val_accuracy": 0.9685185185185184,
+        "params": 17226,
+        "mean_seconds": 0.7171174629999465
+      }
+    }
+  },
+  "test": {
+    "wide": [
+      {
+        "seed": 17,
+        "loss": 0.10019297897815704,
+        "correct": 349,
+        "count": 360
+      },
+      {
+        "seed": 29,
+        "loss": 0.10475225746631622,
+        "correct": 346,
+        "count": 360
+      },
+      {
+        "seed": 43,
+        "loss": 0.10274605453014374,
+        "correct": 348,
+        "count": 360
+      }
+    ],
+    "reference": [
+      {
+        "seed": 17,
+        "loss": 0.11199336498975754,
+        "correct": 349,
+        "count": 360
+      },
+      {
+        "seed": 29,
+        "loss": 0.1050652414560318,
+        "correct": 348,
+        "count": 360
+      },
+      {
+        "seed": 43,
+        "loss": 0.10673262178897858,
+        "correct": 348,
+        "count": 360
+      }
+    ]
+  },
+  "checkpoint_validation_replays": 24,
+  "archive_sha256": "3c11ca60b4701b5484aee5a7e5b9ae1431d668ad843ab584bf3c435197d460eb"
+}
