@@ -1,0 +1,31 @@
+name: External qualification acquisition
+on:
+  push:
+    branches: [research/external-qualification-CDE]
+    paths: [.github/workflows/external-qualification-acquire.yml]
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Acquire and verify canonical MNIST test files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p acquisition
+          cd acquisition
+          curl --fail --location --retry 2 --max-time 60 -o t10k-images-idx3-ubyte.gz https://storage.googleapis.com/cvdf-datasets/mnist/t10k-images-idx3-ubyte.gz
+          curl --fail --location --retry 2 --max-time 60 -o t10k-labels-idx1-ubyte.gz https://storage.googleapis.com/cvdf-datasets/mnist/t10k-labels-idx1-ubyte.gz
+          printf '%s\n' '9fb629c4189551a2d022fa330f957f3 t10k-images-idx3-ubyte.gz' 'ec29112dd5afa0611ce80d1b7f02629c t10k-labels-idx1-ubyte.gz' > canonical.md5
+          md5sum -c canonical.md5
+          gzip -t *.gz
+          sha256sum *.gz > SHA256SUMS
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mnist-test-canonical
+          path: acquisition/
+          retention-days: 7
+          if-no-files-found: error
