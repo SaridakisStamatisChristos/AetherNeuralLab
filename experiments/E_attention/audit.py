@@ -57,7 +57,7 @@ def arithmetic():
     for b in range(2):
      for h in range(4):
       for i in range(L):
-       ids=np.flatnonzero(mask[b,0,i]);a=np.array([np.dot(q[b,h,i],k[b,h,j])/2 for j in ids])
+       ids=np.flatnonzero(mask[b,0,i]);a=np.array([np.dot(q[b,h,i],k[b,h,j])/2 for j in ids]);
        if len(ids):
         p=np.exp(a-a.max());out[b,h,i]=sum((p[j]*v[b,h,t] for j,t in enumerate(ids)))/p.sum()
     actual=run.attention(*[torch.tensor(a) for a in (q,k,v)],torch.tensor(mask)).numpy();delta=float(np.max(abs(actual-out)));assert delta<1e-12;mx=max(mx,delta);n+=1
