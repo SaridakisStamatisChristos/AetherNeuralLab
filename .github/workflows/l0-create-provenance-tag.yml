@@ -1,0 +1,21 @@
+name: Create L0 provenance tag
+on:
+  push:
+    branches: [research/L0-reproducibility-repair]
+    paths: [.github/workflows/l0-create-provenance-tag.yml]
+permissions:
+  contents: write
+jobs:
+  create-tag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Create and verify the single new tag
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = SaridakisStamatisChristos/AetherNeuralLab
+          target=b4d9558d58f9a6a3988f7106e026bff82a0fcfb6
+          gh api --method POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref=refs/tags/evidence-l0-v2 -f sha="$target"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/evidence-l0-v2" --jq .object.sha)" = "$target"
