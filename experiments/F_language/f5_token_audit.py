@@ -17,7 +17,7 @@ def audit_fit(train,t):
  if t.kind=='bpe':
   q=[list(s.encode()) for s in train]
   for i,(a,b,n) in enumerate(t.merges):
-   counts=collections.Counter()
+   counts=collections.Counter();
    for seq in q:counts.update(zip(seq[:-1],seq[1:]))
    expected=sorted(counts,key=lambda pair:(-counts[pair],pair))[0];assert (a,b)==expected and n==256+i and counts[expected]>=2
    q=[pair_merge(seq,(a,b),n) for seq in q]
