@@ -5,3 +5,6 @@
 The external B2 archive contains executed `B2_spatial/run.py`, full `results.json`, per-arm records, model checkpoints and reproduction instructions. Source and archive hashes are recorded in `historical_summary.json`; neither source nor binary archive has been copied into this repository at this checkpoint. The separate historical B1 ZIP is an input. Run from extracted B2 directory with pinned dependencies: `for mode in baseline zeros_0 zeros_1 circular_0 circular_1 summary; do OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run.py ../AetherNeuralLab_B1.zip "$mode"; done`.
 
 Next B3: matched parameter budgets, larger receptive fields, alternative pooling and training schedules; seek external data for independent confirmation. No novelty claims.
+
+## L0 source restoration
+Historical run.py is now tracked byte-for-byte (95c246030aa9dd733b69ffdc5593988e218c7ed2), superseding the archive-only statement above. L0 executed baseline mode against the original B1 ZIP successfully, with no neural retraining. See ../../docs/REPRODUCTION.md and tools/evidence.py extract-b for the archive dependency.

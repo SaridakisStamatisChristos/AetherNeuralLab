@@ -31,3 +31,6 @@ The raw evidence, original scorer and corrected scorer, local source corpus, tra
 Historical B2 empty nested ZIP retained unchanged; all historical 921 manifest hashes and 274 finite weights checked. B5 writer identity, natural language neural validation and institutional replication are unresolved. F1–F5 scope and reproduction: REPORT.md.
 
 Next dependency-ready gate: G1. Develop on separate cumulative research branch. No merge to main or final release without explicit approval.
+
+## L0 corpus restoration
+See acquire_corpus.py and ../../docs/REPRODUCTION.md. SHA-256-pinned recovery of five TeX excerpts and two original license notices from local Debian installation passed; F1 dataset/provenance/eight tokenizer files are byte-identical to historical files. Debian apt download path is documented, not executed here. F external natural-language qualification is still open.

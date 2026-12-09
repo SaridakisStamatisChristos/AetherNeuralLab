@@ -9,3 +9,6 @@ Results: 58/58 neural checkpoint replays, 24/24 classical refits, 4/4 archive SH
 Limitations: one dataset reused across campaigns; no external generalization test; replay is not retraining except A1; no GPU/Windows/CI qualification. A2 split overlap and A3/A4 shared test samples prevent interpreting repeated scores as independent population replicates. A4 changes update counts with data budgets. No novelty or universal architecture ranking claim.
 
 Next B1: matched MLP/CNN comparison crossed with translation augmentation, fixed parameter and training budgets where feasible, validation-only choices; exploratory legacy digits benchmark with separately sourced untouched external data reserved for confirmation. Report clean accuracy, shift accuracy, cross entropy, parameters, training and inference time, and clipping/cropping sensitivity. Do not select or tune using test labels.
+
+## L0 source restoration
+The exact archived audit.py is now in Git (98dcff9f1a8b3db9fa62cea9d988c93cd4dba641). It requires original A archives and includes fresh A1 training; it was not re-executed during L0. See ../../docs/REPRODUCTION.md.

@@ -27,3 +27,6 @@ Both Git blobs read back and matched local Git object identities exactly.
 Extract the cumulative ZIP and enter D. Install CPU torch and numpy/scipy/scikit-learn/threadpoolctl, versions recorded in environment.json. Run python run.py D1 (repeat D2/D3/D4), optionally partition by worker arguments i n. Completed run pairs checked by digest and skipped. Run python audit.py to replay archived checkpoints; logistic.json and split.json are included in the archive. To reproduce from repository alone, first supply split.json from archive and fit LogisticRegression(C=1,max_iter=1500) on flattened run.digits() training rows; save logistic.json with accuracy, log_loss and parameter count before audit. Use separate clean output directory for fresh training.
 
 Next: E1 attention, with independent acquisition gates C5/D5 open. Work in a new branch from this checkpoint.
+
+## L0 input restoration
+Historical split.json is now tracked (05a1e107a121eefa09a4e203a279fe291374a35e); D1 digits() loaded 1077/360/360 examples locally without training. This supersedes the requirement to extract split.json from an external archive. Historical audit still requires archived checkpoint evidence.
