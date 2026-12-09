@@ -1,0 +1,157 @@
+{
+  "status": "PASS_LOCAL_REPRODUCIBILITY_AND_PRELIMINARY_WRITER_DISJOINT_VALIDATION",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "threads": 1
+  },
+  "checks": {
+    "archive_integrity": 4,
+    "neural_checkpoint_replays": 36,
+    "tta_replays": 3,
+    "svm_refits": 1,
+    "b4_models_replayed": 12,
+    "b4_centroid_ablation_channel_max_delta": 0,
+    "cyclic_models": 12,
+    "maximum_cyclic_logit_delta": 0.000002384185791015625,
+    "maximum_historical_loss_delta": 1.7881393432617188e-7
+  },
+  "external": {
+    "source": "https://raw.githubusercontent.com/leolanggeng/assgn3_bagging_svm/main/optdigits.tra",
+    "provider": "UCI Optical Recognition of Handwritten Digits DOI 10.24432/C50P49; CC BY 4.0",
+    "sample_rule": "floor((i+0.5)*3823/100), i=0..99, zero-based",
+    "sample_count": 100,
+    "sample_sha256": "e59e0cd93764b6a5688659264de557f58a933e2bf7bd9e4b3db5a8809d29bdc7",
+    "sample_fnv1a": "a4221f20",
+    "labels": [
+      8,
+      12,
+      12,
+      7,
+      10,
+      10,
+      10,
+      10,
+      13,
+      8
+    ],
+    "exact_overlap_with_original_1797": 0,
+    "summary": {
+      "B1/mlp_0": {
+        "clean": 0.9633333333333333,
+        "shift1": 0.3283333333333333,
+        "shift2": 0.08708333333333333,
+        "circular1": 0.37
+      },
+      "B1/mlp_1": {
+        "clean": 0.96,
+        "shift1": 0.8254166666666668,
+        "shift2": 0.2175,
+        "circular1": 0.7295833333333333
+      },
+      "B1/cnn_0": {
+        "clean": 0.9733333333333333,
+        "shift1": 0.4708333333333334,
+        "shift2": 0.14229166666666668,
+        "circular1": 0.5125
+      },
+      "B2/cnn_tta9": {
+        "clean": 0.9633333333333333,
+        "shift1": 0.8454166666666666,
+        "shift2": 0.33791666666666664,
+        "circular1": 0.815
+      },
+      "B1/cnn_1": {
+        "clean": 0.9633333333333333,
+        "shift1": 0.9037499999999999,
+        "shift2": 0.33,
+        "circular1": 0.8225
+      },
+      "B2/zeros_0": {
+        "clean": 0.7833333333333332,
+        "shift1": 0.4458333333333333,
+        "shift2": 0.20375,
+        "circular1": 0.44875
+      },
+      "B2/zeros_1": {
+        "clean": 0.7666666666666666,
+        "shift1": 0.5841666666666666,
+        "shift2": 0.316875,
+        "circular1": 0.5866666666666666
+      },
+      "B2/circular_0": {
+        "clean": 0.5766666666666667,
+        "shift1": 0.4091666666666667,
+        "shift2": 0.3129166666666667,
+        "circular1": 0.5766666666666667
+      },
+      "B2/circular_1": {
+        "clean": 0.5133333333333333,
+        "shift1": 0.4454166666666666,
+        "shift2": 0.335625,
+        "circular1": 0.5133333333333333
+      },
+      "B3/zeros_1": {
+        "clean": 0.9833333333333334,
+        "shift1": 0.9758333333333332,
+        "shift2": 0.9035416666666666,
+        "circular1": 0.92125
+      },
+      "B3/zeros_2": {
+        "clean": 0.9833333333333334,
+        "shift1": 0.9787500000000001,
+        "shift2": 0.8977083333333332,
+        "circular1": 0.92875
+      },
+      "B3/circular_1": {
+        "clean": 0.9733333333333333,
+        "shift1": 0.9820833333333333,
+        "shift2": 0.8691666666666666,
+        "circular1": 0.9733333333333333
+      },
+      "B3/circular_2": {
+        "clean": 0.9466666666666667,
+        "shift1": 0.9641666666666667,
+        "shift2": 0.8747916666666665,
+        "circular1": 0.9466666666666667
+      },
+      "SVM": {
+        "clean": 0.96,
+        "shift1": 0.415,
+        "shift2": 0.105625,
+        "circular1": 0.46
+      }
+    }
+  },
+  "source_git_blobs": {
+    "B1": "cce462e350656f1fcf622a2874294d3a7422ebfd",
+    "B2": "95c246030aa9dd733b69ffdc5593988e218c7ed2",
+    "B3": "8b7619a190e1f25eb8e53658e43287e36a797118",
+    "B4": "c0522ccf5adc25615a4d7df8c94d1bdce018f667"
+  },
+  "source_present_on_parent": {
+    "B1": true,
+    "B2": false,
+    "B3": true,
+    "B4": true
+  },
+  "cumulative_archive": {
+    "filename": "AetherNeuralLab_Campaigns_AB.zip",
+    "bytes": 5982475,
+    "sha256": "bba78bfd79d6f47a2d58256f000a2525f4338f73e88c716c5ebd01f48c9fecd9",
+    "github_hosted": false
+  },
+  "audit": {
+    "source_sha256": "7e251899cd9f293425a42907bd87d2e62b14c1ac34bb34d7d563c97d7fc01315",
+    "source_git_blob": "aaa2a94de45b31297bac5d1d1cf17d859b405fb0",
+    "raw_results_sha256": "0e74a7a0000b7440db1ff1242e636213d25b0c90f68d4ae597bfc814589e3f68"
+  },
+  "limitations": [
+    "Same acquisition dataset, separate original writer split; mirror not compared byte-for-byte to UCI original; systematic sample only; not MNIST or independent acquisition.",
+    "Checkpoint inference replay, not neural retraining; archived model constructors reused; shift oracle independently implemented.",
+    "B4 centroid classification, validation channel scores and group ablation re-audited, not drift or figure rendering.",
+    "No GPU, Windows, CI qualification or merge."
+  ]
+}
