@@ -12,7 +12,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Correct the single evidence tag with an exact old-target lease
+      - name: Correct the single evidence tag through the GitHub refs API
         shell: bash
         run: |
           set -euo pipefail
@@ -23,11 +23,6 @@ jobs:
           endpoint="repos/$GITHUB_REPOSITORY/git/ref/tags/evidence-l0-v1"
           test "$(gh api "$endpoint" --jq .object.type)" = commit
           test "$(gh api "$endpoint" --jq .object.sha)" = "$expected"
-          gh auth setup-git --hostname github.com
-          git init --quiet .
-          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch --no-tags --depth=1 origin "$target"
-          test "$(git rev-parse FETCH_HEAD)" = "$target"
-          git push --force-with-lease="$tag:$expected" origin "$target:$tag"
+          gh api --method PATCH "repos/$GITHUB_REPOSITORY/git/refs/tags/evidence-l0-v1" -f sha="$target" -F force=true --jq .object.sha
           test "$(gh api "$endpoint" --jq .object.sha)" = "$target"
           printf 'Verified %s moved from %s to %s\n' "$tag" "$expected" "$target"
