@@ -1,0 +1,305 @@
+{
+  "parent": "a2758f77516fb30ef34125896ce1debcf6d1783b",
+  "distinct_archived_python_blob_count": 50,
+  "matched": 49,
+  "rows": [
+    {
+      "sha": "73ecbbb4b1e23c45745b5b9d2603b3c3073dd87e",
+      "paths": [
+        "experiments/A1_digits_mlp/train.py"
+      ]
+    },
+    {
+      "sha": "cf30bf8723a47826c3ff4a77735abfa0c996de1a",
+      "paths": [
+        "experiments/A2_baselines/run.py"
+      ]
+    },
+    {
+      "sha": "af6d1ad4edc4cdb011681ce137273556feab8682",
+      "paths": [
+        "experiments/A3_ablations/run.py"
+      ]
+    },
+    {
+      "sha": "e29d404b9a5ef68bde003116c2e842c91c46ac69",
+      "paths": [
+        "experiments/A4_robustness/run.py"
+      ]
+    },
+    {
+      "sha": "98dcff9f1a8b3db9fa62cea9d988c93cd4dba641",
+      "paths": [
+        "experiments/A5_qualification/audit.py"
+      ]
+    },
+    {
+      "sha": "cce462e350656f1fcf622a2874294d3a7422ebfd",
+      "paths": [
+        "experiments/B1_cnn_factorial/run.py"
+      ]
+    },
+    {
+      "sha": "95c246030aa9dd733b69ffdc5593988e218c7ed2",
+      "paths": [
+        "experiments/B2_spatial/run.py"
+      ]
+    },
+    {
+      "sha": "8b7619a190e1f25eb8e53658e43287e36a797118",
+      "paths": [
+        "experiments/B3_cnn_optimization/run.py"
+      ]
+    },
+    {
+      "sha": "c0522ccf5adc25615a4d7df8c94d1bdce018f667",
+      "paths": [
+        "experiments/B4_representation/run.py"
+      ]
+    },
+    {
+      "sha": "aaa2a94de45b31297bac5d1d1cf17d859b405fb0",
+      "paths": [
+        "experiments/B5_qualification/audit.py"
+      ]
+    },
+    {
+      "sha": "7192663478b389bc6152c5b13a7339817fb10825",
+      "paths": [
+        "experiments/C_representation/audit.py"
+      ]
+    },
+    {
+      "sha": "2ab4ce805376386165e8575fc6529b84d67d4637",
+      "paths": [
+        "experiments/C_representation/run.py"
+      ]
+    },
+    {
+      "sha": "ca58b38e9a7f373faa537ea50e69819c3fe5bf79",
+      "paths": [
+        "experiments/D_recurrence/audit.py"
+      ]
+    },
+    {
+      "sha": "95d467f86ad3c76faea667b87c0e7a003506d937",
+      "paths": [
+        "experiments/D_recurrence/run.py"
+      ]
+    },
+    {
+      "sha": "7678407cdfeafc22dd7cc4fcb6c19c054f632500",
+      "paths": [
+        "experiments/E_attention/audit.py"
+      ]
+    },
+    {
+      "sha": "490f5d9b76060c724382235ed2e0c196594d58cd",
+      "paths": [
+        "experiments/E_attention/benchmark.py"
+      ]
+    },
+    {
+      "sha": "f5fb6c84666b79865f03b337041fae1a81bb29b7",
+      "paths": [
+        "experiments/E_attention/run.py"
+      ]
+    },
+    {
+      "sha": "ea4ceb6fb11731bcf9966f295b344ac23bbf21af",
+      "paths": [
+        "experiments/external_qualification/evaluate.py"
+      ]
+    },
+    {
+      "sha": "e56ca5b855d973d9b5f1c89b1a65882beaf4994c",
+      "paths": [
+        "experiments/external_qualification/sensitivity.py"
+      ]
+    },
+    {
+      "sha": "ce96b6d009afb0c8142bccc25f482465af066d04",
+      "paths": [
+        "experiments/F_language/audit_history.py"
+      ]
+    },
+    {
+      "sha": "e51072e4b426179ebe0eedd7c02f2ea7b5d8211f",
+      "paths": [
+        "experiments/F_language/f1.py"
+      ]
+    },
+    {
+      "sha": "c3bc27f94c3f276de4ab19bd927f7059d6c1ab92",
+      "paths": [
+        "experiments/F_language/f2.py"
+      ]
+    },
+    {
+      "sha": "83de9724d4f5e093eea726b0396297238c0e60fe",
+      "paths": [
+        "experiments/F_language/f4.py"
+      ]
+    },
+    {
+      "sha": "e54a6280febf031b324528695cb676caeb1339a4",
+      "paths": [
+        "experiments/F_language/f5.py"
+      ]
+    },
+    {
+      "sha": "c17995d37e3af5b042398adb83c5880e880d1041",
+      "paths": [
+        "experiments/F_language/f5_token_audit.py"
+      ]
+    },
+    {
+      "sha": "739aff89da4d16e563207f18551d3e7805897df3",
+      "paths": []
+    },
+    {
+      "sha": "7f6e47d482ddb4bbe11b185417acb313b0910502",
+      "paths": [
+        "experiments/G_graph/baseline_repair.py"
+      ]
+    },
+    {
+      "sha": "68bc69f892802b754e8ba6b8eb64364d3ad419a0",
+      "paths": [
+        "experiments/G_graph/fresh_challenge.py"
+      ]
+    },
+    {
+      "sha": "02a92d29a414a1b10a3e6ccb984bffea7224a85b",
+      "paths": [
+        "experiments/G_graph/graphlab.py"
+      ]
+    },
+    {
+      "sha": "77d5c63e43d5cab46c667abb5630254c22fcc584",
+      "paths": [
+        "experiments/G_graph/qualify.py"
+      ]
+    },
+    {
+      "sha": "0be679b9e612a915801f27b50614fbc36f5ee736",
+      "paths": [
+        "experiments/G_graph/repair.py"
+      ]
+    },
+    {
+      "sha": "51c87d3338e59cc2133d24d132a5bed56f558a22",
+      "paths": [
+        "experiments/H_rl/audit.py"
+      ]
+    },
+    {
+      "sha": "8e6ecbe2b22dd874c4df9e5b785a116bde01765b",
+      "paths": [
+        "experiments/H_rl/audit_initial.py"
+      ]
+    },
+    {
+      "sha": "ebbb47e39ddb2d07e5e15cdf308620063c23bb56",
+      "paths": [
+        "experiments/H_rl/reproduce.py"
+      ]
+    },
+    {
+      "sha": "cfe77d6890687e4b92ba0a18a2b64037213bf476",
+      "paths": [
+        "experiments/H_rl/rl.py"
+      ]
+    },
+    {
+      "sha": "c8d6158baff29137ab3d5232550c7b21cb793ca9",
+      "paths": [
+        "experiments/I_evolution/audit.py"
+      ]
+    },
+    {
+      "sha": "fcbd3554987b5c38330d8e1258d6c5fe9d0f3acd",
+      "paths": [
+        "experiments/I_evolution/challenge.py"
+      ]
+    },
+    {
+      "sha": "9b1f823621eb5a1c91f3ca8994b843ef3750f814",
+      "paths": [
+        "experiments/I_evolution/evolve.py"
+      ]
+    },
+    {
+      "sha": "990ead927f8e6ff49fceec7b30a7c3c8a3741db0",
+      "paths": [
+        "experiments/I_evolution/reproduce.py"
+      ]
+    },
+    {
+      "sha": "25be4ef819f0ce156cd09eff0329637b87df1bcc",
+      "paths": [
+        "experiments/J_memory/associative.py"
+      ]
+    },
+    {
+      "sha": "985c74d8049a7fb7049bf0c150321bab3feef623",
+      "paths": [
+        "experiments/J_memory/audit.py"
+      ]
+    },
+    {
+      "sha": "6eef93f5a6a86062cab2dc924fe470e0399f6c51",
+      "paths": [
+        "experiments/J_memory/control_audit.py"
+      ]
+    },
+    {
+      "sha": "88611f4404ac75f7a6cf0a32e98843d210d8d8f5",
+      "paths": [
+        "experiments/J_memory/controls.py"
+      ]
+    },
+    {
+      "sha": "6dd0a9767f57ea7eb636bae7d099db2fcb1c3a08",
+      "paths": [
+        "experiments/J_memory/memorylab.py"
+      ]
+    },
+    {
+      "sha": "c08bab880b0279fc6b97def737f5ff106ead1042",
+      "paths": [
+        "experiments/K_architectures/audit.py"
+      ]
+    },
+    {
+      "sha": "8a2470cfee23cd658bd3c4b5505baa3e2e230f37",
+      "paths": [
+        "experiments/K_architectures/k.py"
+      ]
+    },
+    {
+      "sha": "2ac54daf858ced0079850ca3635800f37984f873",
+      "paths": [
+        "experiments/K_architectures/reproduce.py"
+      ]
+    },
+    {
+      "sha": "8b61379805f24d2e0a1468c15635b1b8c231333e",
+      "paths": [
+        "experiments/K_architectures/stress.py"
+      ]
+    },
+    {
+      "sha": "bd1bf1bbe549ee17a2803b0df25a59276c6368eb",
+      "paths": [
+        "experiments/F_language/acquire_corpus.py"
+      ]
+    },
+    {
+      "sha": "2db2a81e8f7e09f291d4e81822953136e2e0a3d7",
+      "paths": [
+        "tools/evidence.py"
+      ]
+    }
+  ]
+}
