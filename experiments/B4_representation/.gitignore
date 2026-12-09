@@ -1,0 +1,6 @@
+results.json
+partial.json
+*.npz
+*.png
+run.log
+__pycache__/
