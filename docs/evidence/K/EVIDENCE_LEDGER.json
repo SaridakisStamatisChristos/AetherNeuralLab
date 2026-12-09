@@ -1,0 +1,361 @@
+{
+  "campaign": "K",
+  "state": "VERIFIED_SCOPED",
+  "gates": {
+    "K1": "VERIFIED_SCOPED",
+    "K2": "VERIFIED_SCOPED",
+    "K3": "VERIFIED_SCOPED",
+    "K4": "VERIFIED_SCOPED",
+    "K5": "VERIFIED_SCOPED"
+  },
+  "scientific_hypotheses": {
+    "H1": false,
+    "H2": false,
+    "H3": false
+  },
+  "novelty": "UNVERIFIED",
+  "prior_checkpoint": "fe7cac4b4bec1ecba747539115b047607a308145",
+  "prior_archive_sha256": "37612d3a04070ae2e82f10ad0255a27cda1035a70ff0a316ee9dea78e7b7b72f",
+  "source_commit": "5ad9625d450fd73d91bd3acc0f0db417eb93d635",
+  "primary_runs": 40,
+  "epochs": 720,
+  "training_updates": 8640,
+  "training_example_presentations": 552960,
+  "reproduction_runs": 4,
+  "reproduction_epochs": 72,
+  "cumulative_primary_runs": 677,
+  "cumulative_random_initialization_runs": 674,
+  "cumulative_epochs": 42385,
+  "cumulative_scoped_gates": 55,
+  "primary_params": 682,
+  "audit": {
+    "checks": 360,
+    "predictions": 130560,
+    "disagreements": 0,
+    "max_logit_error": 1.9344143040611605e-05,
+    "max_nll_error": 1.402424644414424e-06,
+    "primary_episodes": 3648,
+    "fresh_episodes": 384,
+    "binary_cases": 16356,
+    "stress_model_conditions": 400,
+    "historical_manifest_matches": 1593,
+    "historical_bad_zip": "known zero-byte B2 nested ZIP"
+  },
+  "means": {
+    "content": {
+      "val": 0.4,
+      "test": 0.3760416666666666,
+      "long32": 0.4130208333333334,
+      "long128": 0.3770833333333333,
+      "weak128": 0.4109375,
+      "noise32": 0.34375,
+      "near32": 0.39375,
+      "unique128": 1.0,
+      "fresh96": 0.5083333333333333
+    },
+    "recency": {
+      "val": 0.9604166666666668,
+      "test": 0.9432291666666668,
+      "long32": 0.721875,
+      "long128": 0.3234375,
+      "weak128": 0.3265625,
+      "noise32": 0.6229166666666667,
+      "near32": 0.4932291666666667,
+      "unique128": 0.22135416666666666,
+      "fresh96": 0.14322916666666666
+    },
+    "stick": {
+      "val": 0.9479166666666667,
+      "test": 0.946875,
+      "long32": 0.9348958333333334,
+      "long128": 0.8552083333333332,
+      "weak128": 0.740625,
+      "noise32": 0.790625,
+      "near32": 0.590625,
+      "unique128": 0.8666666666666666,
+      "fresh96": 0.7473958333333333
+    },
+    "stick_raw": {
+      "val": 0.9479166666666667,
+      "test": 0.946875,
+      "long32": 0.9348958333333334,
+      "long128": 0.8552083333333332,
+      "weak128": 0.740625,
+      "noise32": 0.7692708333333333,
+      "near32": 0.590625,
+      "unique128": 0.8666666666666666,
+      "fresh96": 0.7473958333333333
+    },
+    "gate": {
+      "val": 0.375,
+      "test": 0.3661458333333333,
+      "long32": 0.4026041666666667,
+      "long128": 0.37239583333333337,
+      "weak128": 0.3552083333333333,
+      "noise32": 0.3692708333333333,
+      "near32": 0.3270833333333333,
+      "unique128": 0.9208333333333334,
+      "fresh96": 0.446875
+    },
+    "max1": {
+      "val": 0.9479166666666667,
+      "test": 0.9453125,
+      "long32": 0.9328125,
+      "long128": 0.8557291666666668,
+      "weak128": 0.7682291666666667,
+      "noise32": 0.7630208333333333,
+      "near32": 0.5953124999999999,
+      "unique128": 0.8708333333333332,
+      "fresh96": 0.8552083333333332
+    },
+    "max2": {
+      "val": 0.928125,
+      "test": 0.9296875,
+      "long32": 0.9067708333333332,
+      "long128": 0.8010416666666668,
+      "weak128": 0.628125,
+      "noise32": 0.7859375,
+      "near32": 0.5453125000000001,
+      "unique128": 0.7979166666666667,
+      "fresh96": 0.8296875
+    },
+    "delta": {
+      "val": 0.7791666666666667,
+      "test": 0.8359375,
+      "long32": 0.6395833333333334,
+      "long128": 0.32760416666666664,
+      "weak128": 0.265625,
+      "noise32": 0.5416666666666667,
+      "near32": 0.36302083333333335,
+      "unique128": 0.2229166666666667,
+      "fresh96": 0.446875
+    }
+  },
+  "paired": {
+    "H1": {
+      "differences": [
+        -0.09114583333333326,
+        -0.0625,
+        -0.04166666666666663,
+        -0.04947916666666663,
+        -0.02604166666666663
+      ],
+      "mean": -0.05416666666666663,
+      "bootstrap_95": [
+        -0.0739583333333333,
+        -0.0364583333333333
+      ]
+    },
+    "H2": {
+      "differences": [
+        -0.17447916666666674,
+        -0.11197916666666663,
+        -0.08854166666666663,
+        -0.06510416666666674,
+        -0.12239583333333326
+      ],
+      "mean": -0.1125,
+      "bootstrap_95": [
+        -0.1447916666666667,
+        -0.08125000000000002
+      ]
+    },
+    "H3": {
+      "differences": [
+        -0.21614583333333337,
+        -0.11979166666666663,
+        -0.13541666666666663,
+        -0.10416666666666674,
+        -0.125
+      ],
+      "mean": -0.14010416666666667,
+      "bootstrap_95": [
+        -0.17968750000000003,
+        -0.1135416666666667
+      ]
+    }
+  },
+  "fresh_exploratory": {
+    "differences": [
+      0.140625,
+      0.125,
+      0.10416666666666674,
+      0.09114583333333326,
+      0.078125
+    ],
+    "mean": 0.1078125,
+    "bootstrap_95": [
+      0.08854166666666666,
+      0.12760416666666666
+    ]
+  },
+  "stress_means": {
+    "content": {
+      "random_0": 0.5140625,
+      "coherent_0": 0.5140625,
+      "random_8": 0.51015625,
+      "coherent_8": 0.4703125,
+      "random_32": 0.51328125,
+      "coherent_32": 0.42421875,
+      "random_128": 0.51953125,
+      "coherent_128": 0.36875,
+      "random_256": 0.5125,
+      "coherent_256": 0.34140625
+    },
+    "recency": {
+      "random_0": 1.0,
+      "coherent_0": 1.0,
+      "random_8": 0.24296875,
+      "coherent_8": 0.090625,
+      "random_32": 0.1171875,
+      "coherent_32": 0.0,
+      "random_128": 0.140625,
+      "coherent_128": 0.0,
+      "random_256": 0.10546875,
+      "coherent_256": 0.0
+    },
+    "stick": {
+      "random_0": 0.9953125,
+      "coherent_0": 0.9953125,
+      "random_8": 0.86328125,
+      "coherent_8": 0.77890625,
+      "random_32": 0.7890625,
+      "coherent_32": 0.66171875,
+      "random_128": 0.69296875,
+      "coherent_128": 0.52578125,
+      "random_256": 0.6625,
+      "coherent_256": 0.4515625
+    },
+    "stick_raw": {
+      "random_0": 0.9953125,
+      "coherent_0": 0.9953125,
+      "random_8": 0.86328125,
+      "coherent_8": 0.77890625,
+      "random_32": 0.7890625,
+      "coherent_32": 0.66171875,
+      "random_128": 0.69296875,
+      "coherent_128": 0.52578125,
+      "random_256": 0.6625,
+      "coherent_256": 0.4515625
+    },
+    "gate": {
+      "random_0": 0.565625,
+      "coherent_0": 0.565625,
+      "random_8": 0.5390625,
+      "coherent_8": 0.40546875,
+      "random_32": 0.52734375,
+      "coherent_32": 0.35,
+      "random_128": 0.5109375,
+      "coherent_128": 0.30546875,
+      "random_256": 0.50625,
+      "coherent_256": 0.27890625
+    },
+    "max1": {
+      "random_0": 0.99609375,
+      "coherent_0": 0.99609375,
+      "random_8": 0.92734375,
+      "coherent_8": 0.809375,
+      "random_32": 0.90546875,
+      "coherent_32": 0.69375,
+      "random_128": 0.82890625,
+      "coherent_128": 0.5734375,
+      "random_256": 0.80859375,
+      "coherent_256": 0.49765625
+    },
+    "max2": {
+      "random_0": 0.99453125,
+      "coherent_0": 0.99453125,
+      "random_8": 0.884375,
+      "coherent_8": 0.78046875,
+      "random_32": 0.86640625,
+      "coherent_32": 0.64921875,
+      "random_128": 0.80703125,
+      "coherent_128": 0.5109375,
+      "random_256": 0.78671875,
+      "coherent_256": 0.44453125
+    },
+    "delta": {
+      "random_0": 0.96875,
+      "coherent_0": 0.96875,
+      "random_8": 0.3640625,
+      "coherent_8": 0.08359375,
+      "random_32": 0.3703125,
+      "coherent_32": 0.08359375,
+      "random_128": 0.35,
+      "coherent_128": 0.08359375,
+      "random_256": 0.34921875,
+      "coherent_256": 0.08359375
+    }
+  },
+  "reproductions": [
+    {
+      "mode": "stick",
+      "seed": 17,
+      "history_exact": true,
+      "weights_byte_identical": true,
+      "sha256": "6f0e0aa308a24424542b0c8af051cf6d713420cf1cbc96f30f49f171a569ee69",
+      "epochs": 18
+    },
+    {
+      "mode": "max1",
+      "seed": 17,
+      "history_exact": true,
+      "weights_byte_identical": true,
+      "sha256": "bdd4788ed2a4a372de9efa6be4d088728743c3fc15517b2ca2a48c3b9365ae43",
+      "epochs": 18
+    },
+    {
+      "mode": "max2",
+      "seed": 17,
+      "history_exact": true,
+      "weights_byte_identical": true,
+      "sha256": "09c62d2484042e97f8247ef9c38e4f47628294531445d29e9ed45027cf27ff7d",
+      "epochs": 18
+    },
+    {
+      "mode": "delta",
+      "seed": 17,
+      "history_exact": true,
+      "weights_byte_identical": true,
+      "sha256": "4376e353d12abc991e4a2c0858a79f795a62fa7ca1e5497a78a645056f53cb43",
+      "epochs": 18
+    }
+  ],
+  "theorem_ledger": {
+    "K-T1": "PROVED_RESTRICTED",
+    "K-T2": "PROVED_RESTRICTED",
+    "K-T3": "PROVED_COUNTEREXAMPLE",
+    "novelty": "UNVERIFIED",
+    "formal_checker": "NOT_RUN"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "hashes": {
+    "PROTOCOL.md": "cefc2040a4408ff79e9170406f9dc1e518d08a393b6c030c43d1b3b0da284568",
+    "k.py": "fecc1be68dd2b56f7dd7e0938695e9c6d7b5c4b685f106f9fe693f16ac7dccab",
+    "audit.py": "6f8b1375000f80ef0c9bfb243bd67b546d4e78b56df2d8728f008aa16293f294",
+    "reproduce.py": "0532f19196d40a0174949d82be047b4ad74806247c936afbe18ef28b7f780cfe",
+    "stress.py": "a878b9983c5bf8794b51eda28817952025acd25f83907a9ac064d995f052f44e",
+    "K5_audit.json": "7555b17879776d288be51286795aa1fce18e33c87899e0f6d330af72c23918ec",
+    "K5_reproduction.json": "78a98c9447c277e50a3ac74a328c594660f78d97c479921be217c3668838b957",
+    "K4_stress.json": "4c2574a9a0611b4b2bc2b244f77f5bbaf2b57de525866a0297f3cdca78d5d1c2",
+    "THEOREMS.md": "22269ded2b618d26537821ad99f61a1c1170a2465408db445bd58be9fce36294",
+    "NOVELTY.md": "2b8bd5d2aef390bd1658d2f786c93c0c71fa63e9c359cf1776af094438e3d05b",
+    "REPORT.md": "050314beefe2b62db3bc9a740e68e2f6585b859d4dc72a86317aa0e4ab0add46",
+    "historical_inventory.json": "aaa6acfd0f11231e44463d1c2339f8e8e10074c7d266ab3a1091270ced88cccf"
+  },
+  "limitations": [
+    "single synthetic task; no institutional replication",
+    "five paired seeds; post-hoc fresh and multiplicity results exploratory",
+    "nominal parameter/update matched not compute matched; simplified delta and ALiBi-like baselines",
+    "protocol frozen locally before training, not public preregistration",
+    "novelty unverified; fuzzy algebra prior art",
+    "no formal proof checker, full vendor qualification or CUDA/Windows validation",
+    "historical B2/B5/F limitations retained"
+  ]
+}

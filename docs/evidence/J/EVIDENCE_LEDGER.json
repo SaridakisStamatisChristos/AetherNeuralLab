@@ -1,0 +1,204 @@
+{
+  "campaign": "J",
+  "parent_commit": "c34afaf575282c61f65b3e13aa7c4f6a4ccca91a",
+  "source_commit": "433973c5d2862061d94c9d7e0460ea25630134f0",
+  "branch": "research/J-neural-memory",
+  "gates": {
+    "J1": {
+      "state": "VERIFIED_SCOPED",
+      "evidence": "J1_summary.json"
+    },
+    "J2": {
+      "state": "VERIFIED_SCOPED",
+      "evidence": "J2_summary.json"
+    },
+    "J3": {
+      "state": "VERIFIED_SCOPED",
+      "evidence": "J3_results.json"
+    },
+    "J4": {
+      "state": "VERIFIED_SCOPED",
+      "evidence": "J4_summary.json + J4_conditioned.json"
+    },
+    "J5": {
+      "state": "VERIFIED_SCOPED",
+      "evidence": "J5_audit.json + control_integrity.json + J5_reproduction.json"
+    }
+  },
+  "primary_runs": 33,
+  "primary_epochs": 960,
+  "reproduction_runs": 3,
+  "reproduction_epochs": 80,
+  "cumulative_primary_runs": 637,
+  "cumulative_random_initializations": 634,
+  "cumulative_primary_epochs": 41665,
+  "cumulative_scoped_gates": 50,
+  "source": {
+    "audit.py": {
+      "sha256": "8af5697a440d5b2ff5e8afd4e91027122895e439bbfcef3ccc051ef1226db86e",
+      "git_blob": "985c74d8049a7fb7049bf0c150321bab3feef623"
+    },
+    "associative.py": {
+      "sha256": "4c56e09c39813a59f86cc8246f46349fa85761f11a51b6591fe535a00ecd49f5",
+      "git_blob": "25be4ef819f0ce156cd09eff0329637b87df1bcc"
+    },
+    "memorylab.py": {
+      "sha256": "bdafd5a7926befd9ed5fbdc2b7253f0ebe846bb4f7c7e3cce9b2f59c5655be22",
+      "git_blob": "6dd0a9767f57ea7eb636bae7d099db2fcb1c3a08"
+    },
+    "controls.py": {
+      "sha256": "50f2eb98a0e7af4dc19ceb4c0f6a109cabdfacf3fe47ccdba10dd1696d718778",
+      "git_blob": "88611f4404ac75f7a6cf0a32e98843d210d8d8f5"
+    },
+    "control_audit.py": {
+      "sha256": "61fd3c3aa4dd602d474465fea9570bde11ef20c96c04932dbbe19138d6478366",
+      "git_blob": "6eef93f5a6a86062cab2dc924fe470e0399f6c51"
+    }
+  },
+  "audit": {
+    "dataset": {
+      "episodic_oracle_cases": 3040,
+      "exact_episode_disjoint": true,
+      "partition_counts": {
+        "train": 640,
+        "val": 160,
+        "test": 320,
+        "long16": 320,
+        "long32": 320,
+        "long64": 320,
+        "repeat": 320,
+        "near": 320,
+        "noise": 320,
+        "continual_train": 512,
+        "continual_val": 192,
+        "continual_test": 384
+      }
+    },
+    "hopfield": {
+      "retrieval_replays": 8640,
+      "energy_transitions": 8005,
+      "max_energy_error": 0
+    },
+    "neural_runs": 27,
+    "numerical_metrics": 234,
+    "max_logit_error": 1.3867553423363432e-05,
+    "max_nll_error": 1.7818190230500797e-06,
+    "paired_overwrite": [
+      {
+        "id": "J1_attention_17",
+        "paired_accuracy": 0.4984375,
+        "max_logit_difference": 6.661338147750939e-16
+      },
+      {
+        "id": "J1_attention_29",
+        "paired_accuracy": 0.5,
+        "max_logit_difference": 8.881784197001252e-16
+      },
+      {
+        "id": "J1_attention_43",
+        "paired_accuracy": 0.5,
+        "max_logit_difference": 8.881784197001252e-16
+      }
+    ],
+    "continual_shared_head_upper_bound": 0.7317708134651184,
+    "independence": "NumPy/SciPy implementation, independent discrete integer oracle, fresh synthetic corpus generator, same host, no institutional replication"
+  },
+  "control_integrity": {
+    "control_checkpoints": 6,
+    "max_nll_error": 3.2661996218763534e-07,
+    "checks": [
+      "source/data/weight hashes",
+      "finite tensors",
+      "parameter counts",
+      "phase validation winners",
+      "train-only replay buffer indices"
+    ],
+    "records": [
+      {
+        "id": "naive_17",
+        "weights_sha256": "9b6882c83335228770b3a39c2c01458121c8fc1c33fe77a1a0b68b64c2cbda56",
+        "verified": true
+      },
+      {
+        "id": "naive_29",
+        "weights_sha256": "e2c507225412828ca13e6f366459da368d1e25d940abbcc5dd51159b353fdcda",
+        "verified": true
+      },
+      {
+        "id": "naive_43",
+        "weights_sha256": "f0103da1e8f9245064d64ef23aff3553a4e97f468f41c4d7f72ff32cc6a0b303",
+        "verified": true
+      },
+      {
+        "id": "replay_17",
+        "weights_sha256": "1b4b060f39d473ca3612a80ceb0c400723c2b6c7efc5185793bdceb089f0fe78",
+        "verified": true
+      },
+      {
+        "id": "replay_29",
+        "weights_sha256": "4147bf91d68341744b6abe309a7ec6df40c506fa027bd4d2b56631495d2ec30a",
+        "verified": true
+      },
+      {
+        "id": "replay_43",
+        "weights_sha256": "3381b9aaa8d9bd350b07fe6f46a17a288600eec6932f186578a9f94b8b7bd70f",
+        "verified": true
+      }
+    ]
+  },
+  "reproductions": [
+    {
+      "id": "J1_attention_17",
+      "history_exact": true,
+      "metrics_exact": true,
+      "byte_identical_weights": true,
+      "epochs": 20,
+      "weight_sha256": "b3d9a6411ca52537debb7c44b8cddd71a1be1646e9edefff2afedca7751068dd"
+    },
+    {
+      "id": "J2_ntm_17",
+      "history_exact": true,
+      "metrics_exact": true,
+      "byte_identical_weights": true,
+      "epochs": 20,
+      "weight_sha256": "c156fac598606d27b60c8784df24b39c8844ad85c5b593703f6141390f33fc42"
+    },
+    {
+      "id": "J4_replay_17",
+      "history_exact": true,
+      "metrics_exact": true,
+      "byte_identical_weights": true,
+      "epochs": 40,
+      "weight_sha256": "5325c67c573d38883c322b34417a98c7a16724f45b496e1e0adfe4eb6a3d043e"
+    }
+  ],
+  "evidence_sha256": {
+    "J1_baseline.json": "50bea874d64a3403877a2be5f3119ded8cd650965d5bda6ce425bf462493755b",
+    "J1_summary.json": "0511f9e45e0e4b6969dcd3f4e1ccd5ca18f29111ed3664b137d77b2ae96ccfde",
+    "J2_summary.json": "082395c5dccab73e4281d36162e62d3619ee16612dff337daa4a695c31c800e6",
+    "J3_results.json": "3bb92406424691514ea2c18aa46d97191854ddb51fd188460afad04a346f4de8",
+    "J4_conditioned.json": "f1e37e23c4b052d5da8984476fe2c3590a887f169ed6eade1a25dd3911786ab3",
+    "J4_summary.json": "5374e79a65dea81ca3bc0b1bc848d1c256644d1a8e658681b7e9df6c3632d7d4",
+    "J5_audit.json": "f4233fcb6a523aa20a61a0e8598bf4f7ffb8ba7afbba2346eb632944e8014647",
+    "J5_reproduction.json": "4e8b70af2a9a3af338b9c81f2e28e72ca27b7d7e372424a77f49d0787c63caa5",
+    "control_integrity.json": "b5901821609c65cc5294ad80dafe1bb995aeda3f5dd6bf384dd7d5ba92ed4fca",
+    "data_card.json": "d37e82ef5dda86c9e4fb30fb10170021f4a1efa9d11764ee387501291dc8e966",
+    "parent_audit.json": "e4d519d4c657de9caaa21356f8db9c051acef577b89201b246ac49ba30c2cea4"
+  },
+  "negative_results": [
+    "recurrent retrieval near chance",
+    "bounded bank long-sequence decline",
+    "order-free attention cannot implement last-write-wins",
+    "Hopfield interference",
+    "unconditioned task-label conflict and residual forgetting"
+  ],
+  "open": [
+    "institutional replication",
+    "independent empirical memory dataset",
+    "compute-matched comparisons",
+    "Windows and CUDA qualification",
+    "historical B2 and B5 limitations",
+    "full vendor audit"
+  ],
+  "next": "K1"
+}
