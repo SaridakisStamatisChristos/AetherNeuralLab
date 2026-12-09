@@ -1,0 +1,3 @@
+# L0 interpretation addendum
+
+See [external review response](../../docs/REVIEW_RESPONSE.md). Original K protocol was committed after training and is not public prospective registration. No result or historical protocol has been modified. K's candidate selection should be interpreted against the simple-baseline pattern across A–J, not only memory architecture failures. Exact latest-match lookup dominates all clean retrieval comparisons; noisy oracle is 96.875% on noise32. Three primary hypotheses failed; p=1 exploratory gains are not confirmatory. L's prospective protocol was committed before any new L training.

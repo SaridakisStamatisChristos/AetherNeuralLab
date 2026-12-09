@@ -25,3 +25,6 @@ Exact executed Git blobs verified by readback: run.py f5fb6c84666b79865f03b33704
 From extracted E directory, install CPU PyTorch, NumPy, SciPy, scikit-learn and threadpoolctl (versions in environment.json). Run python run.py E1 (repeat E2/E3/E4), optionally partition by worker arguments i n. Completed runs checked by digest and skipped. python audit.py replays stored checkpoints and tests arithmetic; python benchmark.py measures timings. Original split and external sample included in archive. Use a separate directory for fresh training. The executed source files are committed to research/E-attention with exact Git object identities verified. No merge to main.
 
 Next: Campaign F1, miniature language model corpus and tokenization. C5/D5/E5 external acquisition gates remain open.
+
+## L0 correction: E3 interpretation
+Causal seed 17/29/43 mode accuracies are 54.296875%, 100%, 100%; bidirectional 100% for all three. The mean gap is entirely driven by a single causal seed failure. It does not estimate the performance effect of future-token leakage. Separate future-token interventions show exactly zero causal earlier-logit change in all seeds, and nonzero bidirectional changes. Bidirectional remains invalid as an autoregressive baseline. See [review response](../../docs/REVIEW_RESPONSE.md).

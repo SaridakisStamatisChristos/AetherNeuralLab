@@ -1,16 +1,21 @@
 # Research programme
 
-A — Foundational MLPs: A1 digits baseline (trained, checkpoint verified); A2 classical baselines and multi-seed comparisons; A3 capacity and regularization; A4 optimization and calibration; A5 qualification.
-B — CNNs: image classification, inductive biases and robustness.
-C — Autoencoders: compression, reconstruction and latent representations.
-D — Recurrent networks: RNN, LSTM and GRU sequence learning.
-E — Transformers: attention implementation, ablations and scaling.
-F — Miniature language models: tokenizer, corpus, causal transformer, training, held-out perplexity and inference.
-G — Graph neural networks.
-H — Reinforcement learning.
-I — Neuroevolution and architecture search.
-J — Neural memory mechanisms.
-K — Novel architectures and falsifiable hypotheses.
-L — Comparative scientific qualification.
+A–K: experiments executed within their documented local scopes; consult reports for failures, caveats, and partial external qualification. Historical status labels are internal bookkeeping, not independent certification.
 
-All campaigns after A1 are planned, not completed. CPU-first; optional CUDA; fixed data partitions; validation-based model selection; test isolation; multi-seed statistics; matched baselines; preserve negative results, raw logs, weights and environment metadata. Avoid repeatedly tuning against A1 test data; use new untouched evaluation or nested resampling for future comparisons. No expensive CI by default. Separate research branches for future campaigns.
+A — MLP, classical baselines, capacity, optimization and robustness.
+B — CNNs, spatial invariance, optimization and representations.
+C — Autoencoders, PCA and representation compression.
+D — Recurrent sequence models.
+E — Attention, positional information and causal semantics.
+F — Miniature language models and generalization.
+G — Graph neural networks and structural limitations.
+H — Reinforcement learning and transfer.
+I — Neuroevolution and architecture search.
+J — Neural and explicit memory.
+K — Experimental architecture hypotheses; three primary hypotheses failed, novelty unverified.
+L0 — Reproducibility repair. See REVIEW_RESPONSE.md; evidence-only binary hosting and remote CI verification still open.
+L1–L5 — Historical qualification, selected ten-seed fresh experiments, benchmark atlas, manuscript, theorem ledger, negative-results compendium, adversarial qualification. Prospective protocol committed before new training.
+
+Primary research theme: simple task-appropriate baselines frequently rival or outperform more complex neural models at the investigated scale; in-distribution performance is not proof of algorithmic understanding. Selected experiments in L prospectively test this pattern, without treating architecture superiority as a goal.
+
+No retrospective test tuning; no unauthorized merge or final release. CPU-first; limited CI; reproducibility, statistical uncertainty and negative evidence before novelty claims.
