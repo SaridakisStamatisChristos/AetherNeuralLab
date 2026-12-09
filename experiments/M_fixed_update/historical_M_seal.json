@@ -1,0 +1,63 @@
+{
+  "parent_sha256": "1da4fd5316069ceca7f278e407e1708f9b4f08b66dd54f384e2a8f1edc224738",
+  "source_sha256": "3c9dbb605e2d7db98420b178f6a1f15ddd15820cf6f94af3d2960887637fd73e",
+  "diamonds_source_sha256": "9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4",
+  "datasets": {
+    "diamond_test": {
+      "sha256": "099111c2df55e5b1e6babcc37ed69726ebece7307fe66db2da90b32e3971ec4c",
+      "n": 5393
+    },
+    "diamond_train": {
+      "sha256": "a1f7414d8d5841bc9850b5dc8a27d3a89e31f54bb8fcfba86ea52ce0eaad166a",
+      "n": 43153
+    },
+    "diamond_val": {
+      "sha256": "7592754264678622b0e6220c6b79fe1949f3829a36be0e9bb11c5a987730cfbd",
+      "n": 5394
+    },
+    "memory_clean12": {
+      "sha256": "db55b7a18c1a6fae4f2412874de304b44f0d6b8aae4b0cb8795ef57dd7ba08c1",
+      "n": 5000
+    },
+    "memory_coherent264": {
+      "sha256": "e388d467622d27e5200e38daa78722bc9924afbe4cebf72022c89a21a4717da5",
+      "n": 5000
+    },
+    "memory_long128": {
+      "sha256": "49b2bceeb18e44e114b8fce8bc1cea3b54c4b3994fb0d3335d7702a47c741f83",
+      "n": 5000
+    },
+    "memory_repeat96": {
+      "sha256": "c3d178c971b34375ceb747d7604d93e26aadb35f72c18354cbbe44b1f1a260a7",
+      "n": 5000
+    },
+    "memory_train": {
+      "sha256": "4c8fe14eecddd1b4daca573ff7a3519e0c6eb8da37e03bfbd2968d23bd86312c",
+      "n": 100000
+    },
+    "memory_val": {
+      "sha256": "2f8a069f36ba642571d4445fcb4b1e18fe1f50e37dc6248e0d4ad7ea0777287d",
+      "n": 5000
+    },
+    "mnist_test": {
+      "sha256": "077ffcadb3da9c888cc5f548a39838a069dd1b193ce2426c68587d66f9c88d3a",
+      "n": 3000
+    },
+    "mnist_train": {
+      "sha256": "befca4569dc2b9533f12746dd5b16a635bcfa3f411eef1857437d62564b8ba2b",
+      "n": 6000
+    },
+    "mnist_val": {
+      "sha256": "8ca06b2ac5a847a475d3af4e334767ab3b782c85c819f4e99d3729125a1a13ba",
+      "n": 1000
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "cpu_threads": 2,
+    "cuda": false
+  }
+}
