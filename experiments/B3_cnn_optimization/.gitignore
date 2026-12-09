@@ -1,0 +1,4 @@
+*.pt
+*_?_*.json
+results.json
+__pycache__/

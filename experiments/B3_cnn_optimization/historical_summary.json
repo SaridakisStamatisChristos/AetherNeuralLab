@@ -1,0 +1,257 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "device": "CPU",
+    "threads": 1
+  },
+  "parameters": 17258,
+  "epochs": 60,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "split": {
+    "train": 1077,
+    "validation": 360,
+    "test": 360
+  },
+  "denominators": {
+    "clean": 360,
+    "shift1": 2880,
+    "shift2": 5760,
+    "circular1": 2880
+  },
+  "checkpoint_replays": 12,
+  "validation_winner": {
+    "pad": "zeros",
+    "dilation": 1
+  },
+  "runs": [
+    {
+      "pad": "zeros",
+      "dilation": 1,
+      "seed": 17,
+      "best_epoch": 60,
+      "best_val": 0.025447105057537556,
+      "correct": {
+        "clean": 359,
+        "shift1": 2852,
+        "shift2": 5230,
+        "circular1": 2708
+      }
+    },
+    {
+      "pad": "zeros",
+      "dilation": 1,
+      "seed": 29,
+      "best_epoch": 56,
+      "best_val": 0.026828828267753124,
+      "correct": {
+        "clean": 356,
+        "shift1": 2843,
+        "shift2": 5374,
+        "circular1": 2712
+      }
+    },
+    {
+      "pad": "zeros",
+      "dilation": 1,
+      "seed": 43,
+      "best_epoch": 55,
+      "best_val": 0.032159061171114445,
+      "correct": {
+        "clean": 357,
+        "shift1": 2843,
+        "shift2": 5254,
+        "circular1": 2639
+      }
+    },
+    {
+      "pad": "zeros",
+      "dilation": 2,
+      "seed": 17,
+      "best_epoch": 58,
+      "best_val": 0.03505740128457546,
+      "correct": {
+        "clean": 357,
+        "shift1": 2852,
+        "shift2": 5278,
+        "circular1": 2731
+      }
+    },
+    {
+      "pad": "zeros",
+      "dilation": 2,
+      "seed": 29,
+      "best_epoch": 60,
+      "best_val": 0.027568557299673557,
+      "correct": {
+        "clean": 358,
+        "shift1": 2864,
+        "shift2": 5215,
+        "circular1": 2737
+      }
+    },
+    {
+      "pad": "zeros",
+      "dilation": 2,
+      "seed": 43,
+      "best_epoch": 55,
+      "best_val": 0.0412405114620924,
+      "correct": {
+        "clean": 358,
+        "shift1": 2851,
+        "shift2": 5084,
+        "circular1": 2698
+      }
+    },
+    {
+      "pad": "circular",
+      "dilation": 1,
+      "seed": 17,
+      "best_epoch": 60,
+      "best_val": 0.06337204948067665,
+      "correct": {
+        "clean": 352,
+        "shift1": 2804,
+        "shift2": 4886,
+        "circular1": 2816
+      }
+    },
+    {
+      "pad": "circular",
+      "dilation": 1,
+      "seed": 29,
+      "best_epoch": 59,
+      "best_val": 0.04097442515194416,
+      "correct": {
+        "clean": 353,
+        "shift1": 2835,
+        "shift2": 5002,
+        "circular1": 2824
+      }
+    },
+    {
+      "pad": "circular",
+      "dilation": 1,
+      "seed": 43,
+      "best_epoch": 58,
+      "best_val": 0.05223712883889675,
+      "correct": {
+        "clean": 348,
+        "shift1": 2820,
+        "shift2": 5282,
+        "circular1": 2784
+      }
+    },
+    {
+      "pad": "circular",
+      "dilation": 2,
+      "seed": 17,
+      "best_epoch": 58,
+      "best_val": 0.0510043166577816,
+      "correct": {
+        "clean": 352,
+        "shift1": 2837,
+        "shift2": 5095,
+        "circular1": 2816
+      }
+    },
+    {
+      "pad": "circular",
+      "dilation": 2,
+      "seed": 29,
+      "best_epoch": 59,
+      "best_val": 0.04223078861832619,
+      "correct": {
+        "clean": 353,
+        "shift1": 2836,
+        "shift2": 4994,
+        "circular1": 2824
+      }
+    },
+    {
+      "pad": "circular",
+      "dilation": 2,
+      "seed": 43,
+      "best_epoch": 59,
+      "best_val": 0.0534384548664093,
+      "correct": {
+        "clean": 350,
+        "shift1": 2827,
+        "shift2": 5124,
+        "circular1": 2800
+      }
+    }
+  ],
+  "summary": [
+    {
+      "pad": "zeros",
+      "dilation": 1,
+      "validation_loss": 0.028144998165468376,
+      "means": {
+        "clean": 0.9925925925925926,
+        "shift1": 0.9881944444444445,
+        "shift2": 0.9177083333333332,
+        "circular1": 0.9327546296296297
+      },
+      "mean_seconds": 8.773362512666608,
+      "median_inference_ms": 10.169980000000578,
+      "max_cyclic_delta": 14.596513748168945
+    },
+    {
+      "pad": "zeros",
+      "dilation": 2,
+      "validation_loss": 0.034622156682113804,
+      "means": {
+        "clean": 0.9935185185185186,
+        "shift1": 0.991550925925926,
+        "shift2": 0.9014467592592593,
+        "circular1": 0.9451388888888889
+      },
+      "mean_seconds": 8.908675752333314,
+      "median_inference_ms": 9.20705400017141,
+      "max_cyclic_delta": 16.00180435180664
+    },
+    {
+      "pad": "circular",
+      "dilation": 1,
+      "validation_loss": 0.05219453449050585,
+      "means": {
+        "clean": 0.975,
+        "shift1": 0.9790509259259258,
+        "shift2": 0.8778935185185186,
+        "circular1": 0.975
+      },
+      "mean_seconds": 11.749785296000027,
+      "median_inference_ms": 12.041682000017317,
+      "max_cyclic_delta": 9.5367431640625e-7
+    },
+    {
+      "pad": "circular",
+      "dilation": 2,
+      "validation_loss": 0.04889118671417236,
+      "means": {
+        "clean": 0.9768518518518517,
+        "shift1": 0.9837962962962963,
+        "shift2": 0.8803819444444444,
+        "circular1": 0.9768518518518517
+      },
+      "mean_seconds": 12.780936885666733,
+      "median_inference_ms": 12.869356000010157,
+      "max_cyclic_delta": 0.0000019073486328125
+    }
+  ],
+  "archive": {
+    "filename": "AetherNeuralLab_B3.zip",
+    "bytes": 862990,
+    "sha256": "dbab89ddfa222e5da147efc29e1817a1b0f1a20e6019d3e97b9d349015e72422",
+    "github_hosted": false
+  },
+  "source_sha256": "6f453f1e21baa2f94a825430399ccf435cbd0dbe463072a2695f4f7c63fa2d36",
+  "source_git_blob": "8b7619a190e1f25eb8e53658e43287e36a797118"
+}
