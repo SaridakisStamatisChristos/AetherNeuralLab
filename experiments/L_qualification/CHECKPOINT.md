@@ -45,4 +45,4 @@ Final binary is delivered externally, not yet published on GitHub. No new releas
 | L5_reproduction.json | 1cc400bddaa0c9c6bc730f1444ca8a8aed3e37cdffb5d9794d167ae16dc0a515 |
 | L5_sensitivity.json | a111b9631d45512234917aa0b1f076e99d31ce0018afc7db5b321339f32628a0 |
 
-Executed sources: lab.py 12908eda7488d046659a2b36842b73d78719c5bd; audit.py 0aa63219125c8a50141161951cdbd8a16ca89d80; analyse.py 7edc383803090991365a9b98f9b62d601a2c18c3; history.py ce94cbc9843dbd54d39c4c0f2e0cc942f8a405; sensitivity.py a883c0bf3d89bf8947091fdcb5dfcf9872f75a89. See archive reproduction manual for fresh-run commands and exact evidence.
+Executed sources: lab.py 12908eda7488d046659a2b36842b73d78719c5bd; audit.py 0aa63219125c8a50141161951cdbd8a16ca89d80; analyse.py 7edc383803090991365a9b98f9b62d601a2c18c3; history.py ce94cbc9843dbd54d39c4c4c0f2e0cc942f8a405; sensitivity.py a883c0bf3d89bf8947091fdcb5dfcf9872f75a89. See archive reproduction manual for fresh-run commands and exact evidence.
