@@ -23,7 +23,7 @@ Across these small controlled tasks, increased neural architectural complexity f
 
 ## Reproduce
 
-See [reproduction manual](docs/REPRODUCTION.md), [archive provenance and availability](docs/ARCHIVE.md), [review response](docs/REVIEW_RESPONSE.md), and [roadmap](docs/ROADMAP.md). Use a fresh environment and output directory, CPU PyTorch 2.10.0 and pinned packages. Some historical qualification audits require the immutable binary archive, not just repository source; the release asset is **not yet hosted**. The report files and evidence ledgers F–K are now tracked in Git.
+See [reproduction manual](docs/REPRODUCTION.md), [archive provenance and availability](docs/ARCHIVE.md), [review response](docs/REVIEW_RESPONSE.md), and [roadmap](docs/ROADMAP.md). Use a fresh environment and output directory, CPU PyTorch 2.10.0 and pinned packages. Some historical qualification audits require the immutable binary archive, not just repository source; both archives are now publicly downloadable, with the L0 tag discrepancy documented in the archive guide. The report files and evidence ledgers F–K are now tracked in Git.
 
 Historical A1: 349/360 correct, 96.94% accuracy, 17,226 parameters, 50 epochs, selected epoch 49. Single split and seed; not a superiority claim.
 

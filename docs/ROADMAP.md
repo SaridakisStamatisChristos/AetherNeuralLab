@@ -13,7 +13,7 @@ H — Reinforcement learning and transfer.
 I — Neuroevolution and architecture search.
 J — Neural and explicit memory.
 K — Experimental architecture hypotheses; three primary hypotheses failed, novelty unverified.
-L0 — Reproducibility repair. See REVIEW_RESPONSE.md; evidence-only binary hosting and remote CI verification still open.
+L0 — Reproducibility repair. See REVIEW_RESPONSE.md; remote MNIST CI passed and both evidence assets are hosted. L0 tag provenance and external raw reproduction logs remain open.
 L1–L5 — Historical qualification, selected ten-seed fresh experiments, benchmark atlas, manuscript, theorem ledger, negative-results compendium, adversarial qualification. Prospective protocol committed before new training.
 
 Primary research theme: simple task-appropriate baselines frequently rival or outperform more complex neural models at the investigated scale; in-distribution performance is not proof of algorithmic understanding. Selected experiments in L prospectively test this pattern, without treating architecture superiority as a goal.
