@@ -1,0 +1,147 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "device": "CPU",
+    "threads": 1
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "epochs": 40,
+  "split": {
+    "train": 1077,
+    "validation": 360,
+    "test": 360
+  },
+  "b1_replays": 12,
+  "new_checkpoint_replays": 12,
+  "new_train_seconds": 30.870079631999943,
+  "conditions": [
+    "clean",
+    "shift1",
+    "shift2",
+    "circular1"
+  ],
+  "summary": [
+    {
+      "arch": "mlp",
+      "aug": false,
+      "params": 17226,
+      "means": {
+        "clean": 0.9675925925925926,
+        "shift1": 0.31157407407407406,
+        "shift2": 0.08738425925925926,
+        "circular1": 0.3524305555555556
+      }
+    },
+    {
+      "arch": "mlp",
+      "aug": true,
+      "params": 17226,
+      "means": {
+        "clean": 0.962037037037037,
+        "shift1": 0.8190972222222221,
+        "shift2": 0.20237268518518517,
+        "circular1": 0.7188657407407407
+      }
+    },
+    {
+      "arch": "cnn",
+      "aug": false,
+      "params": 17042,
+      "means": {
+        "clean": 0.9648148148148148,
+        "shift1": 0.44004629629629627,
+        "shift2": 0.13344907407407405,
+        "circular1": 0.47997685185185185
+      }
+    },
+    {
+      "arch": "cnn",
+      "aug": true,
+      "params": 17042,
+      "means": {
+        "clean": 0.9759259259259259,
+        "shift1": 0.8818287037037038,
+        "shift2": 0.31498842592592596,
+        "circular1": 0.7837962962962962
+      }
+    },
+    {
+      "arch": "cnn_tta9",
+      "aug": true,
+      "params": 17042,
+      "means": {
+        "clean": 0.9675925925925926,
+        "shift1": 0.8232638888888889,
+        "shift2": 0.3255787037037037,
+        "circular1": 0.7759259259259258
+      }
+    },
+    {
+      "arch": "zeros",
+      "aug": false,
+      "params": 4978,
+      "means": {
+        "clean": 0.75,
+        "shift1": 0.4335648148148148,
+        "shift2": 0.2144675925925926,
+        "circular1": 0.4304398148148148
+      }
+    },
+    {
+      "arch": "zeros",
+      "aug": true,
+      "params": 4978,
+      "means": {
+        "clean": 0.7,
+        "shift1": 0.562037037037037,
+        "shift2": 0.30497685185185186,
+        "circular1": 0.5409722222222223
+      }
+    },
+    {
+      "arch": "circular",
+      "aug": false,
+      "params": 4978,
+      "means": {
+        "clean": 0.5305555555555556,
+        "shift1": 0.4149305555555556,
+        "shift2": 0.29409722222222223,
+        "circular1": 0.5305555555555556
+      }
+    },
+    {
+      "arch": "circular",
+      "aug": true,
+      "params": 4978,
+      "means": {
+        "clean": 0.5,
+        "shift1": 0.45509259259259255,
+        "shift2": 0.34045138888888893,
+        "circular1": 0.5
+      }
+    }
+  ],
+  "invariance": {
+    "group": "Z8 x Z8",
+    "images_per_model": 16,
+    "circular_models": 6,
+    "translations_per_image": 64,
+    "max_logit_delta": 0.000002384185791015625
+  },
+  "archive": {
+    "filename": "AetherNeuralLab_B2.zip",
+    "bytes": 276307,
+    "sha256": "875bbe330e719ac970e1abc8d290f965800d784b351490a262147de24862b5a3",
+    "source_sha256": "e9494c1fe1d2d8710120196dbc470e13f8a2fb8c3a36130a9c0f6c81c3c3204b",
+    "source_git_blob": "95c246030aa9dd733b69ffdc5593988e218c7ed2",
+    "github_hosted": false
+  },
+  "b1_archive_sha256": "e9cd78819e9bf4367b7ff8a83f861d9aa500795dc1a80c2052e34d0947ff36be"
+}
